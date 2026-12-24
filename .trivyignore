@@ -19,3 +19,7 @@ CVE-2026-111181
 # CVE-2026-116689 — follow-redirects (HIGH). Not vulnerable.
 # See: UID2-8239
 CVE-2026-116689 exp:2027-11-02
+
+# CVE-2026-139876 — axios (HIGH). Not vulnerable.
+# See: UID2-8684
+CVE-2026-139876 exp:2027-12-24
